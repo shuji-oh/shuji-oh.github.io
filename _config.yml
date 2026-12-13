@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Shuji Ohira"
 title_separator          : "-"
 name                     : &name "Shuji Ohira"
-description              : &description "personal description"
+description              : &description "Security Consultant at AWS Japan. Authentication and trust in identity federation (SAML / OIDC / OAuth 2.0) and in-vehicle networks. Ph.D. in Computer Science, NAIST."
 url                      : https://shuji-oh.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "shuji-oh/shuji-oh.github.io"
@@ -142,7 +142,9 @@ exclude:
   - config
   - gulpfile.js
   - log
+  - markdown_generator
   - node_modules
+  - portfolio-handoff.md
   - package.json
   - tmp
   - vendor
@@ -179,12 +181,6 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 

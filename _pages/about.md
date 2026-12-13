@@ -1,20 +1,14 @@
 ---
 permalink: /
 title: "Shuji Ohira"
-excerpt: "About me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-Introduction
-------
-I am a Security Consultant at Amazon Web Services Japan, where I help customers design and implement secure cloud architectures with a focus on identity and access management.
-Before joining AWS, I earned my Ph.D. in Computer Science from Nara Institute of Science and Technology (NAIST), where I was a member of the Internet Architecture and Systems Laboratory (inet-lab). During my doctoral studies, I was also a Research Fellow of the Japan Society for the Promotion of Science (DC2).
+I am a security consultant and researcher focused on authentication and where it breaks, in two very different domains: **in-vehicle networks**, where the Controller Area Network has no sender authentication at all, and **identity federation** (SAML, OpenID Connect, OAuth 2.0), where trust is carried across organizational boundaries.
 
-My research focused on cybersecurity for cyber-physical systems, particularly in-vehicle networks such as Controller Area Network. I explored both offensive and defensive approaches, examining how physical-layer characteristics (e.g., voltage and timing anomalies), entropy-based indicators, and kernel-level signals can be leveraged to design—or evade—intrusion detection systems.
+Today I am a Security Consultant at Amazon Web Services Japan, helping enterprise customers secure identity federation and access management on AWS. I also look for weaknesses in the open-source identity stack: I discovered and reported [CVE-2026-113729](https://www.cve.org/CVERecord?id=CVE-2026-113729) in [moov-io/signedxml](https://github.com/moov-io/signedxml), an XML Signature library (the cryptographic core of SAML), and have contributed to [Keycloak](https://github.com/keycloak/keycloak/pull/40558).
 
-After completing my Ph.D., I joined AWS as a Support Engineer, where I worked closely with customers to troubleshoot complex issues and developed deep technical expertise in AWS security services. This experience gave me a practical perspective on how large-scale distributed systems behave in real-world environments.
-
-Across both research and industry, I’ve been particularly interested in the boundaries of trust in complex systems—how assumptions about identity, communication, and protocol behavior can break down in unexpected ways. Today, I continue to explore these themes in cloud and identity systems, especially protocols such as SAML and OpenID Connect, where cross-domain trust relationships can create subtle security challenges.
+Before that, I received my Ph.D. in Computer Science from Nara Institute of Science and Technology (NAIST) in 2023 as a JSPS Research Fellow (DC2). My research identified CAN message senders from physical-layer voltage and timing characteristics, and studied how intrusion detection systems on in-vehicle networks can be evaded. I then joined AWS as a Support Engineer for Security, Identity, and Compliance services, and moved into consulting in October 2025. See my [CV](/cv/) and [publications](/publications/) for details.
